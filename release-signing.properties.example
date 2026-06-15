@@ -1,0 +1,8 @@
+# Copy this file to `release-signing.properties` and fill in your real release keystore values.
+# Do NOT commit `release-signing.properties` or your keystore file.
+
+storeFile=path/to/upload-keystore.jks
+storePassword=your_store_password
+keyAlias=your_key_alias
+keyPassword=your_key_password
+
